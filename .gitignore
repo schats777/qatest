@@ -1,0 +1,5 @@
+# артефакты сборки аниматика
+animatic/out/
+animatic/cards/
+__pycache__/
+*.pyc
